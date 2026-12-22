@@ -17,7 +17,7 @@
 
 **apps & games**
 - [CrankUp](https://github.com/masluny/CrankUp) guitar effects with zero latency: plug the guitar into the laptop and play through amps and pedals, on Windows and macOS
-- [horyzont](https://github.com/masluny/horyzont) island driving game in Godot with 143k trees, because 142k looked empty
+- [OptiTrain](https://github.com/masluny/OptiTrain) reads Apple Health and tells you if today is a training day or a sofa day
 - [Revind](https://github.com/masluny/video-editor) desktop video editor in Tauri, Rust and FFmpeg
 - [gridatlas](https://github.com/masluny/gridatlas) the whole world offline, cut into ~4 km windows ([try it](https://masluny.github.io/gridatlas/))
 
