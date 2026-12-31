@@ -2,7 +2,7 @@
   <img src="assets/parrot.svg" width="270" alt="a pixel macaw walking on a branch">
 </p>
 
-### things i made instead of sleeping
+### My projects
 
 **for AI agents**
 - [write-as-me-skill](https://github.com/masluny/write-as-me-skill) clones your writing style into a skill for Claude Code, Codex and Grok, then scores how much each draft actually sounds like you
