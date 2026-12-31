@@ -21,6 +21,4 @@
 - [Revind](https://github.com/masluny/video-editor) desktop video editor in Tauri, Rust and FFmpeg
 - [gridatlas](https://github.com/masluny/gridatlas) the whole world offline, cut into ~4 km windows ([try it](https://masluny.github.io/gridatlas/))
 
-### a year of commits
-
-<p align="center"><img src="assets/archipelago.svg" width="100%" alt="a year of contributions drawn as an archipelago"></p>
+<p align="center"><img src="assets/apps.gif" width="100%" alt="CrankUp, write as me, Sokolik and factual-research, one after another"></p>
